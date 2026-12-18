@@ -6,6 +6,16 @@ B.Tech graduate in Computer Science & Engineering, based in Hyderabad, India. I 
 
 **Available for immediate joining** — open to Software Engineer, Python Developer, Backend Developer, AI application development, Data Analyst, and technical application/product support opportunities.
 
+## Featured professional project — AI Interview Automation
+
+**Contributor · Collaborative software engineering internship project**
+
+Contributed to a team-built AI interview platform supporting real-time voice interviews and automated scheduling. My work included Python/FastAPI backend services, API integrations, database-backed scheduling and asynchronous processing, transcript handling, and LLM-based evaluation workflows.
+
+**Technologies:** Python, FastAPI, LiveKit, Azure OpenAI, Deepgram, SQL Server, Celery, Redis, Docker.
+
+The team repository is private; I am a contributor, not its sole owner. Source code is not publicly available.
+
 ## What I bring
 
 - Software engineering internship experience with Python-based real-time AI applications, interview scheduling workflows, API integrations and transcript processing.
@@ -30,13 +40,12 @@ B.Tech graduate in Computer Science & Engineering, based in Hyderabad, India. I 
 | [NumPy & pandas](https://github.com/AbhishekTolada/Numpy-Pandas) | Python practice for numerical computing and data manipulation |
 | [Data Science Capstone](https://github.com/AbhishekTolada/Data-Science-Capstone) | Jupyter notebooks and coursework for data analysis |
 
-## Project experience
+## Additional project experience
 
-- **AI interview automation:** Backend scheduling and real-time interview workflows using Python, FastAPI, asynchronous task processing and database-backed scheduling.
 - **Content-based Q&A and MCQ generation:** NLP/LLM-based applications that turn content into answers or structured questions.
 
 The above project experience is separate from the linked public repositories; some work is not published here.
 
 ## Connect
 
-I’m actively seeking an IT opportunity in Hyderabad or with teams hiring remotely. Feel free to connect with me through GitHub.
+I’m actively seeking an IT opportunity in Hyderabad or with teams hiring remotely. Feel free to connect with me through GitHub or [LinkedIn](https://www.linkedin.com/in/abhishek-tolada-108769181).
